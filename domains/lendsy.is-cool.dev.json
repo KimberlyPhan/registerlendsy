@@ -1,0 +1,29 @@
+{
+  "description": "Delegates lendsy.is-cool.dev to Cloudflare for DNS management",
+  "domain": "is-cool.dev",
+  "subdomain": "lendsy",
+
+  "owner": {
+    "repo": "https://github.com/KimberlyPhan/Lendsy",
+    "email": "kimphan@gmail.com"
+  },
+
+  "record": {
+    "NS": [
+      {
+        "type": "NS",
+        "name": "lendsy",
+        "value": "itzel.ns.cloudflare.com",
+        "ttl": 3600
+      },
+      {
+        "type": "NS",
+        "name": "lendsy",
+        "value": "jack.ns.cloudflare.com",
+        "ttl": 3600
+      }
+    ]
+  },
+
+  "proxied": false
+}
